@@ -6,8 +6,8 @@ Generate print-ready 300 DPI Code128 FNSKU barcodes and ISO-compliant QR label s
 
 ## Direct Portable Download
 
-- **Download**: [ZanpathLabelStudio.exe (17.69 MB)](https://dl.zanpath.com/tools/qr-barcode-bulk-label-studio/ZanpathLabelStudio.exe)
-- **SHA256**: `0D7485DB3F4DAEE3A5673002ACBBF9DCD45AC7F64092571AFAE91890A5A09C87`
+- **Download**: [ZanpathLabelStudio.exe (17.82 MB)](https://dl.zanpath.com/tools/qr-barcode-bulk-label-studio/ZanpathLabelStudio.exe)
+- **SHA256**: `F3E9F6027E1722B3AD3474500DBFD39DBCFCDB0CE443F88BDEA97E11BD11B875`
 - **Trial & License**: 3 full-featured free runs; unlock unlimited runs in-place ($24.90 one-time or $9.90/mo).
 - **Languages**: 9 international languages (`EN / ES / PT / FR / DE / IT / ID / JA / KO`).
 - **Portal**: https://tools.zanpath.com/
